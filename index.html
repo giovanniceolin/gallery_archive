@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Archivio — Interior design, 1925–2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="topbar"><a href="#top">Archivio</a><nav><a href="#archive">Archive</a><a href="#studio">Studio</a><a href="#contact">Contact</a></nav></div>
+  <div class="arch l"></div><div class="arch r"></div>
+  <div class="chair" style="left:34%;width:22%;height:30%"></div><div class="chair" style="left:62%;width:20%;height:26%"></div><div class="chair" style="left:-4%;width:16%;height:28%"></div>
+  <div class="table"></div>
+  <span class="yr a">( 1925 )</span><span class="yr b">( 2026 )</span>
+  <div class="rule" style="top:28%"></div><div class="rule" style="top:72%"></div>
+  <h1 class="wordmark">ARCHIVIO</h1>
+  <div class="sub"><span class="tag" style="color:#cfcdc6">( Archive )</span><b>A CENTURY OF IDEAS LIVES AND INTERIORS</b></div>
+</header>
+
+<main>
+<section id="archive">
+  <div class="head"><h2>The archive</h2><p>One hundred years of rooms, drawn and built in Verona and across the Veneto. Open any plate for its materials and the story behind it.</p></div>
+  <div class="filters" role="group" aria-label="Filter by decade">
+    <button aria-pressed="true" data-f="all">All years</button>
+    <button aria-pressed="false" data-f="a">1925–1959</button>
+    <button aria-pressed="false" data-f="b">1960–1999</button>
+    <button aria-pressed="false" data-f="c">2000–2026</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="studio" id="studio">
+  <div class="head"><h2>The studio</h2><p>Founded by Elio Archivio in 1925, now in its fourth generation. Every commission is added to the archive and informs the next.</p></div>
+  <p class="big">We design rooms that are meant to be lived in for decades, using materials that age well.</p>
+  <div class="cols">
+    <div><h3>Residences</h3><p>Apartments and villas planned around the way a family really uses each room.</p></div>
+    <div><h3>Hospitality</h3><p>Hotels, restaurants and boardrooms with warm light, deep textiles and quiet acoustics.</p></div>
+    <div><h3>Restoration</h3><p>Historic interiors repaired with period joinery, lime plaster and hand-woven fabrics.</p></div>
+  </div>
+  <div class="timeline">
+    <div><b>1925</b><span>Elio Archivio opens a joinery and drawing studio near Piazza Bra.</span></div>
+    <div><b>1961</b><span>First hotel commission on Lake Garda, and the start of the textile library.</span></div>
+    <div><b>1998</b><span>The archive is catalogued: 4,000 drawings, samples and photographs.</span></div>
+    <div><b>2026</b><span>One hundred years, and the archive opens to the public online.</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="head"><h2>Contact</h2><p>Studio visits are by appointment, Tuesday to Friday. Tell us about the room and the timeline.</p></div>
+  <a class="mail" href="mailto:studio@archivio.example">studio@archivio.example</a>
+  <p class="tag" style="margin-top:20px">Via Mazzini 14, 37121 Verona</p>
+</section>
+</main>
+<footer><span>© 2026 Archivio Interior Design</span><span>Verona, Italy</span></footer>
+
+<dialog id="dlg" aria-label="Project details">
+  <div class="v"><div class="plate" id="vp"><div class="a"></div><div class="f"></div></div>
+  <div class="vt"><span class="tag" id="vy"></span><h3 id="vn"></h3><p id="vd"></p><dl id="vm"></dl>
+  <div class="nav"><button id="pv">Previous</button><button id="nx">Next</button><button id="cl">Close</button></div></div></div>
+</dialog>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
